@@ -10,7 +10,7 @@ Scripts propios de reconocimiento, escritos mientras aprendía a automatizar las
 | `portScan.sh` | Bash | Escaneo de puertos TCP contra una IP usando `/dev/tcp` |
 | `scanner.py` | Python | Escaneo TCP SYN con Scapy y multihilo |
 | `whichSystem.py` | Python | Estima el SO (Linux/Windows) a partir del TTL de un ping |
-| `picoCTF/hashcrack.py` | Python | Resolución automatizada de un reto de hashes de picoCTF con pwntools |
+| `picoCTF/Challanges/hashcrack.py` | Python | Resolución automatizada de un reto de hashes de picoCTF con pwntools |
 
 ## Uso
 
